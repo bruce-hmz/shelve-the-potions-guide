@@ -9,9 +9,9 @@ declare global {
 }
 
 const NATIVE_BANNER_ID = "ffb1612828a6ef9e472347d222b2234b";
-const NATIVE_BANNER_SRC = `https://pl31091105.profitableratecpmnetwork.com/${NATIVE_BANNER_ID}/invoke.js`;
+const NATIVE_BANNER_SRC = `https://bauval.org/21/${NATIVE_BANNER_ID}`;
 const BOX_300_KEY = "40b567db94ddef4e11917de9995cac8d";
-const BOX_300_SRC = `https://www.highrevenueformat.com/${BOX_300_KEY}/invoke.js`;
+const BOX_300_SRC = `https://bauval.org/22/${BOX_300_KEY}`;
 
 /**
  * Native banner. The invoke.js script scans for #container-{id} when it runs,
@@ -29,6 +29,7 @@ export function AdNativeBanner() {
 
     const script = document.createElement("script");
     script.async = true;
+    script.setAttribute("fetchpriority", "high");
     script.dataset.cfasync = "false";
     script.src = NATIVE_BANNER_SRC;
     host.appendChild(script);
@@ -66,6 +67,7 @@ export function AdBox300() {
     ].join("\n");
 
     const invoke = document.createElement("script");
+    invoke.dataset.cfasync = "false";
     invoke.src = BOX_300_SRC;
 
     host.append(conf, invoke);

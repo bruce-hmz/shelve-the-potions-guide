@@ -124,6 +124,11 @@ export default function HomePage() {
         </div>
       </section>
 
+      <aside className="ad-slot ad-slot--live container" aria-label="Advertisement">
+        <span>Advertisement</span>
+        <AdNativeBanner />
+      </aside>
+
       <section className="section section--ruled" aria-labelledby="guide-heading">
         <div className="container">
           <div className="section-heading">
@@ -142,11 +147,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-
-      <aside className="ad-slot ad-slot--live container" aria-label="Advertisement">
-        <span>Advertisement</span>
-        <AdNativeBanner />
-      </aside>
 
       <section className="section help-section" aria-labelledby="help-heading">
         <div className="container help-grid">
